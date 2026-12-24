@@ -1,0 +1,29 @@
+SoundGrab — Notice and Terms of Use
+
+1. Personal use
+SoundGrab is a free tool for personal use. It lets you save audio content
+you access through a link onto your own computer.
+
+2. Respect for rights
+Only download content you have the right to save: your own work, freely
+licensed content, or content you have the rights holder's permission for.
+Respect the terms of service of YouTube and of any other site you
+download from, and the copyright laws of your country. Do not use
+SoundGrab to distribute, sell, or share protected content.
+
+3. Liability
+The author provides SoundGrab "as is", without warranties of any kind,
+and is not responsible for how it is used or for any damage or data loss
+arising from its use. The user is solely responsible for the content
+they download.
+
+4. Privacy
+SoundGrab does not collect or transmit personal data. Its only network
+connections are those needed to download the requested content and to
+check GitHub for available updates.
+
+5. Trademarks
+YouTube is a trademark of Google LLC. SoundGrab is not affiliated with,
+endorsed, or sponsored by Google or YouTube.
+
+By installing and using SoundGrab you accept these terms.

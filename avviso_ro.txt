@@ -1,0 +1,31 @@
+SoundGrab — Notificare și condiții de utilizare
+
+1. Utilizare personală
+SoundGrab este un instrument gratuit pentru uz personal. Îți permite să
+salvezi pe propriul calculator conținut audio la care accesezi printr-un
+link.
+
+2. Respectarea drepturilor
+Descarcă doar conținut pe care ai dreptul să-l salvezi: opere proprii,
+conținut cu licență liberă sau conținut pentru care ai permisiunea
+titularului. Respectă termenii de utilizare YouTube și ai oricărui alt
+site de pe care descarci, precum și legile privind drepturile de autor
+din țara ta. Nu folosi SoundGrab pentru a distribui, vinde sau partaja
+conținut protejat.
+
+3. Responsabilitate
+Autorul oferă SoundGrab „ca atare", fără garanții de niciun fel, și nu
+este responsabil pentru modul în care este folosit, nici pentru eventuale
+daune sau pierderi de date rezultate din utilizarea lui. Utilizatorul
+este singurul responsabil pentru conținutul pe care îl descarcă.
+
+4. Confidențialitate
+SoundGrab nu colectează și nu transmite date personale. Singurele
+conexiuni de rețea sunt cele necesare pentru descărcarea conținutului
+cerut și pentru verificarea actualizărilor disponibile pe GitHub.
+
+5. Mărci
+YouTube este o marcă a Google LLC. SoundGrab nu este afiliat, aprobat sau
+sponsorizat de Google sau YouTube.
+
+Prin instalarea și utilizarea SoundGrab accepți aceste condiții.

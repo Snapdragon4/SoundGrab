@@ -1,0 +1,29 @@
+SoundGrab — Avviso e condizioni d'uso
+
+1. Uso personale
+SoundGrab è uno strumento gratuito per uso personale. Consente di salvare
+sul proprio computer contenuti audio a cui si accede tramite link.
+
+2. Rispetto dei diritti
+Scarica solo contenuti che hai il diritto di salvare: opere tue, contenuti
+con licenza libera, o contenuti per i quali hai il permesso del titolare.
+Rispetta i termini di servizio di YouTube e di ogni altro sito da cui
+scarichi, e le leggi sul diritto d'autore del tuo Paese. Non usare
+SoundGrab per distribuire, vendere o condividere contenuti protetti.
+
+3. Responsabilità
+L'autore fornisce SoundGrab "così com'è", senza garanzie di alcun tipo, e
+non è responsabile dell'uso che ne viene fatto né di eventuali danni o
+perdite di dati derivanti dal suo utilizzo. Chi usa il programma è
+l'unico responsabile dei contenuti che scarica.
+
+4. Privacy
+SoundGrab non raccoglie né trasmette dati personali. Le uniche connessioni
+di rete sono quelle necessarie per scaricare i contenuti richiesti e per
+verificare la disponibilità di aggiornamenti su GitHub.
+
+5. Marchi
+YouTube è un marchio di Google LLC. SoundGrab non è affiliato, approvato
+o sponsorizzato da Google o YouTube.
+
+Installando e usando SoundGrab accetti queste condizioni.

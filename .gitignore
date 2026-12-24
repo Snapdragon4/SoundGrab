@@ -1,0 +1,10 @@
+build/
+dist/
+installer/
+__pycache__/
+*.pyc
+*.prima-*.py
+*.prima-*.spec
+*.prima-*.iss
+*.vecchia.png
+*.originale.*
